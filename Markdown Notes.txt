@@ -1,0 +1,19 @@
+The Titanic dataset was loaded using the pandas read_csv() function.
+
+Initial exploration was done using .head() and .info() to understand the structure and data types.
+
+Missing values were identified using isnull().sum().
+
+The age column contained missing values, so the median value was used to fill them.
+
+Categorical columns such as embarked and embark_town were filled using the most frequent value (mode).
+
+The deck column had a large number of missing values, so it was removed from the dataset.
+
+Duplicate records were checked and removed using drop_duplicates().
+
+Data types were converted to ensure correct analysis and better performance.
+
+New columns such as age_group and fare_category were created to demonstrate data transformation.
+
+The cleaned dataset was saved as a new CSV file for further analysis and reporting.
